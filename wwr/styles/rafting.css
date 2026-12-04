@@ -322,3 +322,241 @@ footer p {
     font-size: 0.95rem;
     color: #1a1a1a;
 }
+
+/* Home Page Styles */
+.home-hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.home-hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 24px;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 16px 20px;
+    text-align: center;
+    color: #ffffff;
+    background-color: rgba(11, 79, 108, 0.85);
+}
+
+.home-cta {
+    text-align: center;
+    padding: 28px 20px;
+    background-color: var(--accent2-color);
+    margin: 20px 0;
+}
+
+.home-cta p {
+    max-width: 650px;
+    margin: 10px auto 18px;
+    color: #1a1a1a;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.cta-btn:hover {
+    background-color: #08384d;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 16px;
+}
+
+.grid-card {
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    padding: 16px;
+}
+
+.grid-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.grid-card p {
+    color: #1a1a1a;
+}
+
+.newsletter {
+    background-color: var(--accent2-color);
+    padding: 24px 16px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.newsletter p {
+    color: #1a1a1a;
+    margin-bottom: 16px;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.newsletter-form label {
+    font-weight: bold;
+    color: #1a1a1a;
+}
+
+.newsletter-form input {
+    padding: 8px 10px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    border: 1px solid #555555;
+}
+
+/* Trips Page Styles */
+.trips-hero {
+    text-align: center;
+    padding: 32px 20px;
+    background-color: var(--accent2-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.trips-hero h1 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.trips-hero p {
+    max-width: 720px;
+    margin: 0 auto 20px;
+    color: #1a1a1a;
+    line-height: 1.5;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.cta-btn:hover {
+    background-color: #08384d;
+}
+
+.trips-showcase {
+    padding: 28px 16px;
+}
+
+.trips-showcase h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.trip-card {
+    background-color: #ffffff;
+    border: 1px solid #c5cfd6;
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 12px;
+    border-radius: 3px;
+}
+
+.trip-card h3 {
+    margin-bottom: 6px;
+    color: var(--primary-color);
+}
+
+.trip-meta {
+    font-size: 0.92rem;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.trip-card p {
+    color: #1a1a1a;
+    line-height: 1.45;
+}
+
+.trips-table-section {
+    padding: 12px 16px 36px;
+}
+
+.trips-table-section h2 {
+    text-align: center;
+    margin-bottom: 16px;
+    color: var(--primary-color);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.trips-table th,
+.trips-table td {
+    border: 1px solid #4a5568;
+    padding: 12px 14px;
+    text-align: left;
+    color: #1a1a1a;
+}
+
+.trips-table th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.trips-table tbody tr:nth-child(even) {
+    background-color: var(--accent2-color);
+}
+
+@media (max-width: 800px) {
+    .trips-grid {
+        grid-template-columns: 1fr;
+    }
+}
